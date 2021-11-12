@@ -1,4 +1,4 @@
-# <div align="center">**MEMENIM.Core &nbsp; Wiki**</div>
+# <div align="center">**MEMENIM.Core**</div>
 
 
 ## Anonym API
