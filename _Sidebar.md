@@ -2,8 +2,8 @@
 
 ## Anonym API
 
-- [User](https://github.com/MEMENIM-Project/MEMENIM-Core/wiki/Anonym-User-API)
-- [Post](https://github.com/MEMENIM-Project/MEMENIM-Core/wiki/Anonym-Post-API)
-- [Photo](https://github.com/MEMENIM-Project/MEMENIM-Core/wiki/Anonym-Photo-API)
-- [Group](https://github.com/MEMENIM-Project/MEMENIM-Core/wiki/Anonym-Group-API)
-- [Chat](https://github.com/MEMENIM-Project/MEMENIM-Core/wiki/Anonym-Chat-API)
+- [User](Anonym-User-API)
+- [Post](Anonym-Post-API)
+- [Photo](Anonym-Photo-API)
+- [Group](Anonym-Group-API)
+- [Chat](Anonym-Chat-API)
