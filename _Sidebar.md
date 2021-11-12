@@ -1,4 +1,4 @@
-## [Home](/MEMENIM-Project/Memenim/wiki)
+## [Home](/MEMENIM-Project/MEMENIM-Core/wiki)
 
 ## Anonym API
 
